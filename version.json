@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
-  "download_url": "https://github.com/antonlura22-oss/capdub-pro-updates/releases/download/capdub-pro/CapDub_Pro_Setup_v1.0.3.exe",
+  "version": "1.0.4",
+  "download_url": "https://github.com/antonlura22-oss/capdub-pro-updates/releases/download/capdub-pro/CapDub_Pro_Setup_v1.0.4.exe",
   "notes": "- Cập nhật gói Clone giọng nói tùy chọn trong Cài đặt.\n- Sửa lỗi tải tài nguyên trên máy Windows mới (SSL fallback + retry).\n- Tối ưu tự động kiểm tra cập nhật khi mở ứng dụng."
 }
